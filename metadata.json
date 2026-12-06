@@ -1,0 +1,6 @@
+{
+  "name": "Mane India Expense & Visit Portal",
+  "description": "Submit expense claims, log sales visit reports, and manage approvals and payouts at Mane India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
